@@ -1,0 +1,157 @@
+% Authored framing typography is unchanged; the interlinear has its own style.
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.5em}
+\raggedbottom
+
+% Keep font declarations here: fontspec families must be defined pre-document.
+% Automatic discovery can see FreeSerif.otf without finding its companion faces.
+\setmainfont[
+  Ligatures=TeX,
+  BoldFont=FreeSerifBold,
+  ItalicFont=FreeSerifItalic,
+  BoldItalicFont=FreeSerifBoldItalic
+]{FreeSerif}
+\newfontfamily\LogosGreekFont[
+  Renderer=HarfBuzz,Path=preface/fonts/
+]{NotoSans-LogosDemos.ttf}
+\newfontfamily\LogosOldItalicFont[
+  Renderer=HarfBuzz,Script=Old Italic,Path=preface/fonts/
+]{NotoSansOldItalic-LogosDemos.ttf}
+\newfontfamily\LogosKoreanFont[
+  Renderer=HarfBuzz,Path=preface/fonts/
+]{DoHyeon-LogosDemos.ttf}
+\newfontfamily\LogosSyllabicsFont[
+  Renderer=HarfBuzz,Script=Canadian Syllabics,Path=preface/fonts/
+]{NotoSansCanadianAboriginal-LogosDemos.ttf}
+\newfontfamily\LogosChineseFont[
+  Renderer=HarfBuzz,Path=../bin/fonts/
+]{NotoSerifCJKtc-Regular.otf}
+
+\newenvironment{LogosFrame}{%
+  \normalfont\normalsize\color{TextColor}%
+  \linespread{1.08}\selectfont
+  \raggedright\raggedbottom
+  \setlength{\parindent}{0pt}%
+  \setlength{\parskip}{0.5em}%
+  \clubpenalty=10000
+  \widowpenalty=10000
+}{\par\clearpage}
+
+% Unnumbered, introduction-level chapters; the order reverses at the end:
+% The Book / Hello World ... Goodbye World / The Books.
+\newcommand{\LogosFrameHeading}[2]{%
+  \chapter*{\centering\hypertarget{logos-frame-#1}{\TableOfContentsLink{#2}}}%
+  \pdfbookmark[0]{#2}{logos-frame-#1}%
+  \markboth{#2}{#2}}
+\newcommand{\LogosFrameAside}[1]{%
+  \par\addvspace{0.5\baselineskip}%
+  {\centering\small\emph{#1}\par}%
+  \addvspace{0.5\baselineskip}}
+\newcommand{\LogosFrameBreak}{%
+  \par\addvspace{\baselineskip}%
+  {\centering\color{CommentaryInk}\rule{3em}{0.3pt}\par}}
+\newenvironment{LogosFrameQuote}{%
+  \par\Needspace{5\baselineskip}%
+  \begin{list}{}{%
+    \setlength{\leftmargin}{2em}\setlength{\rightmargin}{2em}%
+    \setlength{\topsep}{0.4\baselineskip}%
+    \setlength{\parsep}{0.5\baselineskip}}%
+  \item\relax\upshape
+}{\end{list}}
+\newcounter{LogosRepositoryQuotes}
+\newcommand{\LogosRepositoryAttribution}{%
+  \stepcounter{LogosRepositoryQuotes}%
+  \par\nobreak\smallskip
+  {\raggedleft\small\upshape
+    \ifnum\value{LogosRepositoryQuotes}=1
+      -The Dynamic Read-Writable Free Encyclopedic Repository of the Modern State of Human Knowledge%
+    \else
+      -Ibid.%
+    \fi\par}}
+\newenvironment{LogosHumanQuote}{%
+  \begin{LogosFrameQuote}%
+}{\LogosRepositoryAttribution\end{LogosFrameQuote}}
+% In-place illustrations keep each setup and reveal together, in source order.
+\newcommand{\LogosFrameImage}[2][0.9\linewidth]{%
+  \par\addvspace{0.7\baselineskip}%
+  \noindent\hbox to\linewidth{\hfil
+    \adjustbox{max width=#1,max totalheight=0.65\textheight}{%
+      \includegraphics{preface/images/#2}}%
+    \hfil}\par\nobreak\addvspace{0.7\baselineskip}}
+
+% Normalize visible ink, not em squares: Korean side bearings and San's
+% descender would otherwise interrupt the ridge. Preserve the actual Unicode
+% letters in the PDF. Vowels deliberately form slightly lower peaks.
+\NewDocumentCommand{\LogosPeak}{O{0pt 0pt 0pt 0pt} m m m}{%
+  \adjustbox{trim=#1,totalheight=#2,valign=b}{\normalfont#3#4}}
+\ExplSyntaxOn
+\NewDocumentCommand{\LogosLetter}{m}{
+  \str_case:nnF {#1} {
+    {Λ}{\LogosPeak{0.72em}{\LogosGreekFont}{Λ}}
+    {ʌ}{\LogosPeak{0.54em}{\LogosGreekFont}{ʌ}}
+    {𑀕}{\LogosPeak{0.72em}{\BrahmiFont}{𑀕}}
+    % Do Hyeon: ink bounds (167,97,600,600), advance 768, units/em 1000.
+    {ㅅ}{\LogosPeak[0.167em~0.097em~0.168em~0pt]{0.72em}{\LogosKoreanFont}{ㅅ}}
+    {Δ}{\LogosPeak{0.72em}{\LogosGreekFont}{Δ}}
+    {𐌌}{\LogosPeak{0.72em}{\LogosOldItalicFont}{𐌌}}
+    {ϻ}{\LogosPeak{0.72em}{\LogosGreekFont}{ϻ}}
+    {L}{\LogosPeak{0.72em}{\LogosGreekFont}{L}}
+    {Γ}{\LogosPeak{0.72em}{\LogosGreekFont}{Γ}}
+    {Ꞁ}{\LogosPeak{0.72em}{\LogosGreekFont}{Ꞁ}}
+    {ᒧ}{\LogosPeak{0.72em}{\LogosSyllabicsFont}{ᒧ}}
+    {⅃}{\LogosPeak{0.72em}{\LogosGreekFont}{⅃}}
+  } {\PackageError{logos-frame}{Unknown~wordmark~letter:~#1}{Declare~its~font~in~preface/style.tex.}}
+}
+\NewDocumentCommand{\LogosMountainText}{m}{
+  \mbox{\tl_map_inline:nn {#1} {\LogosLetter{##1}\kern0.025em}\unkern}
+}
+\ExplSyntaxOff
+\newcommand{\LogosMountainName}{\LogosMountainText{Λʌ𑀕ʌㅅΔʌ𐌌ʌϻ}}
+% The dictionary headword omits the first two characters in the manuscript.
+\newcommand{\LogosMountainTail}{\LogosMountainText{𑀕ʌㅅΔʌ𐌌ʌϻ}}
+\newcommand{\LogosIPA}[1]{{\LogosGreekFont #1}}
+\newcommand{\LogosChinese}[1]{{\LogosChineseFont #1}}
+\newcommand{\LogosMountainHeading}{%
+  \section*{\centering\normalfont\Huge\color{CommentaryInk}%
+    \texorpdfstring{\LogosMountainName}{Λʌ𑀕ʌㅅΔʌ𐌌ʌϻ}}%
+  \pdfbookmark[1]{Λʌ𑀕ʌㅅΔʌ𐌌ʌϻ}{logos-frame-mountains}}
+
+% A quiet dictionary setting, with explicit counters and hanging sense numbers.
+\newcounter{LogosSense}
+\newenvironment{LogosSenses}{%
+  \begin{list}{\arabic{LogosSense}.}{%
+    \usecounter{LogosSense}%
+    \setlength{\leftmargin}{1.8em}%
+    \setlength{\labelwidth}{1.3em}%
+    \setlength{\labelsep}{0.5em}%
+    \setlength{\topsep}{0.35\baselineskip}%
+    \setlength{\itemsep}{0.3\baselineskip}%
+    \setlength{\parsep}{0pt}}%
+}{\end{list}}
+\newenvironment{LogosDefinition}[2]{%
+  \par\addvspace{0.8\baselineskip}\Needspace{5\baselineskip}%
+  \noindent\textbf{#1}.\enspace\emph{(#2)}\par\nobreak
+  \begin{LogosSenses}
+}{\end{LogosSenses}}
+\newenvironment{LogosLetterKey}{%
+  \par\Needspace{7\baselineskip}%
+  \begin{list}{}{%
+    \setlength{\leftmargin}{1.8em}%
+    \setlength{\labelwidth}{1.3em}%
+    \setlength{\labelsep}{0.5em}%
+    \setlength{\topsep}{0.5\baselineskip}%
+    \setlength{\itemsep}{0.3\baselineskip}%
+    \setlength{\parsep}{0pt}}%
+}{\end{list}}
+% The manuscript's literal two-by-two arrangement, read clockwise from L.
+\newcommand{\LogosQuadrantMark}{%
+  \par\addvspace{\baselineskip}\Needspace{6\baselineskip}%
+  {\centering\Huge\color{CommentaryInk}%
+    \renewcommand{\arraystretch}{0.9}%
+    \begin{tabular}{@{}c@{\hspace{0.25em}}c@{}}
+      \LogosLetter{Γ} & \LogosLetter{Ꞁ} \\
+      \LogosLetter{L} & \LogosLetter{⅃}
+    \end{tabular}\par}%
+  \addvspace{0.7\baselineskip}}
+
+\input{tex/interlinear.tex}

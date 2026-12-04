@@ -1,0 +1,30 @@
+% Only the English argument is selected; the authored three-argument files stay intact.
+\ifdefined\GilgameshTranslationFile
+  \directlua{gilgameshtranslation = dofile("\luaescapestring{\GilgameshTranslationFile}")}
+  \directlua{tex.sprint("\\def\\GilgameshEnglishCredit{" .. gilgameshtranslation.credit .. "}")
+    tex.sprint("\\def\\GilgameshEnglishScope{" .. gilgameshtranslation.scope .. "}")}
+  \newcommand{\GilgameshSourceNote}[1]{%
+    \par\smallskip{\EnglishFont\small\upshape\color[gray]{0.5}#1\par}}
+  \let\GilgameshReferenceVerse\Verse
+  \newcommand{\GilgameshAddition}[2]{%
+    \begingroup
+      \renewcommand{\theVerseNumber}{#1}%
+      \GilgameshReferenceVerse{}{#2}{}%
+      \addtocounter{VerseNumber}{-1}%
+    \endgroup}
+  \newcommand{\GilgameshSelectedEnglish}{%
+    \directlua{tex.sprint(gilgameshtranslation.english(
+      "\luaescapestring{\CurrentChapter}", \number\numexpr\value{VerseNumber}\relax))}}
+  \newcommand{\GilgameshAdditionsAfter}[1]{%
+    \directlua{tex.sprint(gilgameshtranslation.after(
+      "\luaescapestring{\CurrentChapter}", \number\numexpr#1\relax))}}
+  \let\GilgameshReferenceChapter\Chapter
+  \renewcommand{\Chapter}[1]{%
+    \GilgameshReferenceChapter{#1}%
+    \GilgameshAdditionsAfter{0}}
+  \renewcommand{\Verse}[3]{%
+    % ReferenceVerse increments once before measuring or printing its English.
+    \GilgameshReferenceVerse{#1}{\GilgameshSelectedEnglish}{#3}%
+    \GilgameshAdditionsAfter{\value{VerseNumber}}}
+  \let\Sentence\Verse
+\fi

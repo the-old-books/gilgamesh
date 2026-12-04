@@ -1,0 +1,22 @@
+--- a/logos/bin/shared/interior.tex
++++ b/logos/bin/shared/interior.tex
+@@ -64,7 +64,7 @@
+ \fancyhead[LO,RE]{\small\nouppercase{\rightmark}}
+ \renewcommand{\headrulewidth}{0pt}
+ \setlength{\parindent}{0pt}
+-\setlength{\parskip}{0pt}
++\setlength{\parskip}{0.5em}
+ \setlength{\emergencystretch}{2em}
+ \newcounter{VerseNumber}
+ \newcounter{LogosPhysicalPages}
+--- a/logos/demos/bin/shared/interior.tex
++++ b/logos/demos/bin/shared/interior.tex
+@@ -64,7 +64,7 @@
+ \fancyhead[LO,RE]{\small\nouppercase{\rightmark}}
+ \renewcommand{\headrulewidth}{0pt}
+ \setlength{\parindent}{0pt}
+-\setlength{\parskip}{0pt}
++\setlength{\parskip}{0.5em}
+ \setlength{\emergencystretch}{2em}
+ \newcounter{VerseNumber}
+ \newcounter{LogosPhysicalPages}

@@ -1,0 +1,46 @@
+[
+  {
+    "file": "NotoSans-LogosDemos.ttf",
+    "family": "Noto Sans",
+    "version": "Version 2.015",
+    "characters": "ΛʌΔϻɯLΓꞀ⅃",
+    "source": "fonts/noto-sans-regular.ttf",
+    "upstream": "https://fonts.google.com/noto/specimen/Noto+Sans",
+    "source_sha256": "511cc04b442ffcc3b24d65c2cc780bdffaf482b20ba0aebdc8f27b37017ff0f5",
+    "subset_sha256": "afd8ae0b5a363fb39099e2d2a23d292ad7b579e1ba286691d8fe304cc5556907",
+    "license": "OFL-NotoSans.txt"
+  },
+  {
+    "file": "NotoSansCanadianAboriginal-LogosDemos.ttf",
+    "family": "Noto Sans Canadian Aboriginal",
+    "version": "Version 2.004",
+    "characters": "ᒧ",
+    "source": "fonts/noto-sans-canadian-aboriginal.ttf",
+    "upstream": "https://fonts.google.com/noto/specimen/Noto+Sans+Canadian+Aboriginal",
+    "source_sha256": "7dc9bbc93ca01d713332197a85f959cd42b6d16683bdbdf90eb263db64a85876",
+    "subset_sha256": "edf14b19ded07fccee0c9a00eb67398a682cbd782f5679cd1ac767537824bef0",
+    "license": "OFL-CanadianAboriginal.txt"
+  },
+  {
+    "file": "DoHyeon-LogosDemos.ttf",
+    "family": "Do Hyeon",
+    "version": "Version 1.001",
+    "characters": "ㅅ",
+    "source": "Google Fonts: ofl/dohyeon/DoHyeon-Regular.ttf",
+    "upstream": "https://fonts.google.com/specimen/Do+Hyeon",
+    "source_sha256": "35644be7f28e0a68a447b1f7af351dcde5674b870f24f7b5f43e26d00b4ab653",
+    "subset_sha256": "2034add751005458af21dc012806499fcde981804e8e65ea02b9de0a7f6e1ac7",
+    "license": "OFL-DoHyeon.txt"
+  },
+  {
+    "file": "NotoSansOldItalic-LogosDemos.ttf",
+    "family": "Noto Sans Old Italic",
+    "version": "Version 2.004; ttfautohint (v1.8.4.7-5d5b)",
+    "characters": "𐌌",
+    "source": "Google Fonts: ofl/notosansolditalic/NotoSansOldItalic-Regular.ttf",
+    "upstream": "https://fonts.google.com/noto/specimen/Noto+Sans+Old+Italic",
+    "source_sha256": "be47cca5000d090c3716c86428afbce436864a67c817271af0b57e450e2b7aab",
+    "subset_sha256": "ab790124117f1336874c08f6eeab7a3e0bb3854b9afe458aa9572c38ccb0de8c",
+    "license": "OFL-OldItalic.txt"
+  }
+]

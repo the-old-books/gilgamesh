@@ -1,0 +1,14 @@
+/build/
+__pycache__/
+*.pyc
+/source/gilgamesh/gilgamesh/build/
+/source/enuma-elish/.cache/
+/source/enuma-elish/.logos-cache.lock
+/source/enuma-elish/babylon-enuma-elish/.logos.lock
+/source/enuma-elish/babylon-enuma-elish/*.pdf
+/source/enuma-elish/babylon-enuma-elish/*.aux
+/source/enuma-elish/babylon-enuma-elish/*.log
+/source/enuma-elish/babylon-enuma-elish/*.fls
+/source/enuma-elish/babylon-enuma-elish/*.out
+/source/gilgamesh/gilgamesh/master.pdf
+/.archive/

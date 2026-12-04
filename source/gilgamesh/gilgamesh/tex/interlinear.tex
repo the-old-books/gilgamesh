@@ -1,0 +1,136 @@
+% Compact syllable → sign → gloss stacks precede George and commentary.
+\usepackage{tcolorbox}
+\tcbuselibrary{breakable,skins}
+\setlength{\parskip}{0.5em}
+\raggedbottom
+\definecolor{MutedInk}{gray}{0.43}
+\definecolor{LostInk}{gray}{0.75}
+\definecolor{Signo}{gray}{0}
+\definecolor{Signd}{gray}{0.52}
+\definecolor{Signb}{gray}{0.78}
+\definecolor{Signx}{gray}{0.58}
+\newfontfamily\GilLatin[
+  Ligatures=TeX,
+  BoldFont=FreeSerifBold,ItalicFont=FreeSerifItalic,
+  BoldItalicFont=FreeSerifBoldItalic
+]{FreeSerif}
+\directlua{gilgamesh = dofile('tex/interlinear.lua')}
+\ifdefined\GilgameshDataFile\else\def\GilgameshDataFile{build/verses.lua}\fi
+\directlua{gilgamesh.load('\luaescapestring{\GilgameshDataFile}')}
+
+\newsavebox{\GilGlyphBox}
+\newsavebox{\GilReadingBox}
+\newlength{\GilSignWidth}
+\newcommand{\GilSign}[4]{%
+  \begingroup
+  \sbox{\GilGlyphBox}{{\CuneiformFont\fontsize{8}{10}\selectfont
+    \ifnum#4=1\fontsize{6}{7.5}\selectfont\fi\color{Sign#3}#1}}%
+  \sbox{\GilReadingBox}{{\GilLatin\fontsize{6.5}{8}\selectfont\color{Sign#3}
+    \ifnum#4=1\textsuperscript{#2}\else#2\fi}}%
+  \setlength{\GilSignWidth}{\wd\GilGlyphBox}%
+  \ifdim\wd\GilReadingBox>\GilSignWidth\setlength{\GilSignWidth}{\wd\GilReadingBox}\fi
+  \vbox{\offinterlineskip
+    \hbox to\GilSignWidth{\hfil\raisebox{0pt}[7.5pt][1pt]{\usebox{\GilReadingBox}}\hfil}%
+    \kern0.5pt
+    \hbox to\GilSignWidth{\hfil\raisebox{0pt}[11pt][1pt]{\usebox{\GilGlyphBox}}\hfil}}%
+  \endgroup}
+\newcommand{\GilJoin}{%
+  \vbox{\offinterlineskip
+    \hbox to2pt{\hss\GilLatin\fontsize{6.5}{8}\selectfont
+      \raisebox{0pt}[7.5pt][1pt]{\color{black}-}\hss}%
+    \kern0.5pt\hbox{\rule[-1pt]{0pt}{12pt}\kern0.5pt}}}
+\newcommand{\GilLost}[1]{%
+  \vbox{\offinterlineskip
+    \hbox to12pt{\hfil\GilLatin\fontsize{6.5}{8}\selectfont
+      \raisebox{0pt}[7.5pt][1pt]{\itshape\color{LostInk}#1}\hfil}%
+    \kern0.5pt
+    \hbox to12pt{\hfil\raisebox{0pt}[11pt][1pt]{\color{LostInk}\rule{6.5pt}{8pt}}\hfil}}}
+
+\newsavebox{\GilSignsBox}
+\newsavebox{\GilGlossBox}
+\newlength{\GilWordWidth}
+\newcommand{\GilWord}[3]{%
+  \begingroup
+  \sbox{\GilSignsBox}{#1}%
+  \sbox{\GilGlossBox}{{\GilLatin\fontsize{6.75}{8}\selectfont\mdseries\upshape#2}}%
+  \setlength{\GilWordWidth}{\wd\GilSignsBox}%
+  % A long gloss wraps inside its word; it must not widen every sign column.
+  \ifdim\GilWordWidth<40pt
+    \ifdim\wd\GilGlossBox>40pt
+      \setlength{\GilWordWidth}{40pt}%
+    \else\ifdim\wd\GilGlossBox>\GilWordWidth
+      \setlength{\GilWordWidth}{\wd\GilGlossBox}%
+    \fi\fi
+  \fi
+  \ifdim\GilWordWidth>\linewidth\setlength{\GilWordWidth}{\linewidth}\fi
+  \begin{minipage}[t]{\GilWordWidth}
+    \centering\parindent=0pt\parskip=0pt\GilLatin\mdseries\upshape\color{black}
+    \hyphenpenalty=10000\emergencystretch=1em
+    \adjustbox{max width=\linewidth}{\usebox{\GilSignsBox}}\par
+    {\fontsize{6.75}{8}\selectfont\color{#3}\strut#2\par}%
+  \end{minipage}%
+  \endgroup}
+\newcommand{\GilWordSpace}{\hspace{2.5pt plus 1pt minus 0.5pt}\allowbreak}
+% A source-line marker travels with its first word, even at a row or page break.
+\newcommand{\GilLineStart}[2]{%
+  \hbox{{\GilLatin\fontsize{5.5}{7}\selectfont\color{MutedInk}#1\kern2pt}#2}}
+\newcommand{\GilInterlinear}[1]{%
+  \par\addvspace{3pt}%
+  \begingroup\leftskip=0pt
+  \hangindent=15pt\hangafter=1\rightskip=0pt plus1fil
+  \parfillskip=0pt plus1fil\parskip=0pt
+  \lineskip=2pt\lineskiplimit=1000pt
+  \noindent#1\par\endgroup}
+\newcommand{\GilSourceNote}[1]{%
+  \par\smallskip{\GilLatin\fontsize{7.5}{9.5}\selectfont\itshape\color{MutedInk}#1\par}}
+
+\newcommand{\GilVerseHeading}[1]{%
+  {\color{RuleColor}\hrule height0.3pt}\nobreak\vspace{3pt}%
+  {\GilLatin\fontsize{8.5}{10}\selectfont\noindent
+    \hyperlink{chapter.\CurrentChapter}{\textsc{Gilgamesh \CurrentChapter:\theVerseNumber}}%
+    \hfill\GilReference#1\par}%
+  \nobreak\vspace{3pt}{\color{RuleColor}\hrule height0.3pt}}
+% The empty skin paints no background or frame, including on continuation pages.
+% Keep the breakable container so long passages retain their identifying header.
+\newtcolorbox{GilPassage}{blanker,breakable,
+  width=\linewidth,
+  before skip=6pt,after skip=4pt,pad at break*=4pt,shrink break goal=4pt,
+  title={\GilVerseHeading{}},
+  title after break={\GilVerseHeading{\enspace\textit{continued}}},
+  coltitle=TextColor,fonttitle=\normalfont,
+  toptitle=0pt,bottomtitle=3pt,
+  before upper={\parskip=0pt}}
+
+\renewcommand{\eP}[1]{{\GilLatin\fontsize{10}{12.5}\selectfont
+  \hangindent=1.5em\hangafter=1\rightskip=0pt plus1fil
+  \parfillskip=0pt plus1fil\parskip=0pt\strut#1\par}}
+\renewcommand{\Verse}[3]{%
+  \stepcounter{VerseNumber}%
+  \directlua{gilgamesh.heading('\luaescapestring{#1}')}%
+  \par\Needspace{85pt}%
+  \hypertarget{verse.#1}{}%
+  \begin{GilPassage}
+    \directlua{gilgamesh.render('\luaescapestring{#1}')}%
+    \par\addvspace{6pt}\Needspace{32pt}%
+    {\color{RuleColor}\hrule height0.2pt}\nobreak\vspace{3pt}%
+    \vspace{2pt}#2%
+  \end{GilPassage}%
+  \ifnum\LogosIncludeCommentary=1\relax\GilCommentary{#3}\fi%
+  \par\addvspace{4pt}}
+\let\Sentence\Verse
+
+\ExplSyntaxOn
+\NewDocumentCommand{\GilCommentary}{+m}{
+  \tl_set:Nn \l_tmpa_tl {#1}
+  \tl_remove_all:Nn \l_tmpa_tl {\par}
+  \tl_if_blank:VF \l_tmpa_tl {
+    \par\Needspace{4\baselineskip}
+    {\GilLatin\fontsize{7}{9}\selectfont\color{CommentaryInk}\textsc{Commentary}\par}\nobreak
+    \begingroup\GilLatin\fontsize{10}{12.5}\selectfont
+    \setlength{\parskip}{0.4em}\color{CommentaryInk}#1\par\endgroup
+  }
+}
+\ExplSyntaxOff
+
+\let\GilChapter\Chapter
+\renewcommand{\Chapter}[1]{\clearpage\GilChapter{#1}}

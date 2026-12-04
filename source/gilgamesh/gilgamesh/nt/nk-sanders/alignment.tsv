@@ -1,0 +1,626 @@
+reference	status	adapted	reordered	source_spans	provenance
+01:0a	addition	1	0	00:0-53	
+01:1	corresponding	1	0	00:53-101	
+01:2	corresponding	1	0	00:101-156;00:156-261	
+01:3	corresponding	1	1	00:261-382;00:692-835	
+01:4	corresponding	1	1	00:835-976;00:976-1139	
+01:5	corresponding	0	1	00:1139-1314	
+01:6	absent	0	0		
+01:7	absent	0	0		
+01:8	corresponding	1	1	00:586-644	
+01:9	absent	0	0		
+01:10	absent	0	0		
+01:11	absent	0	0		
+01:12	corresponding	1	1	00:644-692	
+01:13	corresponding	0	1	00:382-444	
+01:13a	addition	1	1	00:444-494;00:494-546	hittite-gifts
+01:14	absent	0	0		
+01:15	corresponding	1	1	00:546-586	
+01:16	corresponding	0	0	01:0-108	
+01:17	corresponding	0	0	01:108-328	
+01:18	corresponding	0	0	01:328-377	
+01:19	corresponding	0	0	01:377-542;01:542-571	
+01:20	corresponding	0	0	01:571-716	
+01:21	corresponding	0	0	01:716-778	
+01:22	corresponding	0	0	01:778-868	
+01:23	corresponding	0	0	01:868-1060	
+01:24	corresponding	0	0	01:1060-1205;01:1205-1301	
+01:25	corresponding	0	0	01:1301-1481	
+01:26	corresponding	0	1	01:1481-1589;01:1662-1730	
+01:27	corresponding	0	1	01:1589-1662;01:1730-1878	
+01:28	corresponding	0	0	01:1878-2041;01:2041-2139	
+01:29	corresponding	0	0	01:2139-2178;01:2178-2291	
+01:30	corresponding	0	0	01:2291-2334;01:2334-2435	
+01:31	corresponding	0	0	01:2435-2588	
+01:32	corresponding	0	0	01:2588-2730	
+01:33	corresponding	0	0	01:2730-2956	
+01:34	corresponding	0	0	01:2956-3037;01:3037-3083	
+01:35	corresponding	0	0	01:3083-3259	
+01:36	corresponding	0	0	01:3259-3348	
+01:37	corresponding	0	0	01:3348-3404;01:3404-3442	
+01:38	corresponding	0	0	01:3442-3475	
+01:39	corresponding	0	0	01:3475-3553	
+01:40	corresponding	0	0	01:3553-3633	
+01:41	corresponding	0	0	01:3633-3679;01:3679-3778	
+01:42	corresponding	0	0	01:3778-4000	
+01:43	corresponding	0	0	01:4000-4062;01:4062-4149	
+01:44	corresponding	0	0	01:4149-4357	
+01:45	corresponding	0	0	01:4357-4397;01:4397-4533	
+01:46	corresponding	0	0	01:4533-4732	
+01:47	corresponding	0	0	01:4732-4816	
+01:48	corresponding	0	0	01:4816-4880;01:4880-4977	
+01:49	corresponding	0	0	01:4977-5036;01:5036-5129	
+01:50	corresponding	0	0	01:5129-5203;01:5203-5362;01:5362-5407	
+01:51	corresponding	0	0	01:5407-5496	
+01:52	corresponding	0	0	01:5496-5627;01:5627-5733	
+01:53	corresponding	0	0	01:5733-5776;01:5776-5925	
+01:54	corresponding	0	0	01:5925-6007;01:6007-6066	
+01:55	corresponding	0	0	01:6066-6188;01:6188-6258	
+01:56	corresponding	0	0	01:6258-6426	
+01:57	corresponding	0	0	01:6426-6520	
+01:58	corresponding	0	0	01:6520-6567;01:6567-6695	
+01:59	corresponding	0	0	01:6695-6798	
+01:60	corresponding	0	0	01:6798-6879;01:6879-6964	
+01:61	corresponding	0	0	01:6964-7074;01:7074-7212	
+01:62	corresponding	0	0	01:7212-7370;01:7370-7414	
+01:63	corresponding	0	0	01:7414-7485	
+01:64	corresponding	0	0	01:7485-7527;01:7527-7712	
+01:65	corresponding	0	0	01:7712-7774	
+01:66	corresponding	0	0	01:7774-7885;01:7885-7931	
+01:67	corresponding	0	0	01:7931-8042;01:8042-8121	
+01:68	corresponding	1	0	01:8121-8178;01:8178-8363	
+01:69	corresponding	1	0	01:8363-8414	
+01:70	corresponding	1	0	01:8414-8528	
+01:71	corresponding	1	0	01:8528-8638	
+01:72	corresponding	1	0	01:8638-8656	
+01:73	corresponding	1	0	01:8656-8681;01:8681-8898	
+01:74	corresponding	0	0	01:8898-9022	
+01:75	corresponding	1	0	01:9022-9090	
+01:75a	addition	1	0	01:9090-9231;01:9231-9349	ob-pennsylvania
+02:1	absent	0	0		
+02:2	corresponding	1	0	01:9349-9539	
+02:3	absent	0	0		
+02:4	corresponding	1	0	01:9539-9679	
+02:4a	addition	1	0	01:9679-10012	ob-pennsylvania
+02:4b	addition	1	0	01:10012-10180	ob-pennsylvania
+02:5	corresponding	1	0	01:10180-10381	
+02:6	corresponding	1	0	01:10381-10657	
+02:6a	addition	1	0	01:10657-10968;01:10968-11115;01:11115-11278	ob-pennsylvania
+02:6b	addition	0	0	01:11278-11472	ob-pennsylvania
+02:7	corresponding	1	0	01:11472-11654	
+02:8	corresponding	1	1	01:12004-12161	
+02:9	corresponding	1	1	01:12161-12356;01:12356-12405	
+02:10	corresponding	1	1	01:12405-12542	
+02:10a	addition	1	1	01:12542-12714;01:12714-12881;01:12881-12969	ob-pennsylvania
+02:11	corresponding	1	1	01:11654-11832;01:11832-12004	
+02:12	absent	0	0		
+02:13	absent	0	0		
+02:14	absent	0	0		
+02:15	corresponding	1	0	01:12969-13034	
+02:15a	addition	1	0	02:0-337;02:337-532;02:532-694	sumerian-destiny
+02:16	corresponding	1	0	02:694-852;02:852-936	
+02:17	corresponding	1	0	02:936-1004	
+02:17a	addition	1	0	02:1004-1173;02:1173-1308;02:1308-1462;02:1462-1628	sumerian-huwawa
+02:18	corresponding	1	0	02:1628-1810;02:1810-1920	
+02:19	corresponding	1	1	02:1920-1971;02:2338-2431	
+02:20	corresponding	1	1	02:1971-2154;02:2154-2226	
+02:21	corresponding	1	1	02:2226-2338	
+02:22	corresponding	1	1	02:2431-2450;02:2625-2662	
+02:23	corresponding	1	1	02:2450-2625	
+02:23a	addition	1	0	02:2662-2769;02:2769-2947;02:2947-2980	ob-yale
+02:23b	addition	1	0	02:2980-3335;02:3335-3480;02:3480-3612	sumerian-huwawa
+02:23c	addition	1	0	02:3612-3861;02:3861-3987;02:3987-4257;02:4257-4395	sumerian-huwawa
+02:23d	addition	1	0	02:4395-4551;02:4551-4720;02:4720-4804	sumerian-huwawa
+02:23e	addition	1	0	02:4804-5004;02:5004-5179;02:5179-5302	sumerian-huwawa
+02:24	absent	0	0		
+02:25	corresponding	1	0	02:5302-5424	
+02:25a	addition	1	0	02:5424-5617;02:5617-5800;02:5800-5901	ob-yale
+02:26	corresponding	1	0	02:5901-6096	
+02:27	corresponding	1	0	02:6096-6274;02:6274-6426	
+02:28	absent	0	0		
+02:29	absent	0	0		
+02:30	absent	0	0		
+02:31	absent	0	0		
+02:32	absent	0	0		
+02:33	absent	0	0		
+02:34	corresponding	1	0	02:6426-6603	
+02:35	corresponding	1	0	02:6603-6776;02:6776-6949	
+02:36	corresponding	1	0	02:6949-7070	
+02:37	corresponding	1	0	02:7070-7266	
+03:1	absent	0	0		
+03:2	absent	0	0		
+03:3	absent	0	0		
+03:4	absent	0	0		
+03:5	corresponding	1	0	02:7266-7324	
+03:6	corresponding	1	0	02:7324-7379;02:7379-7501	
+03:7	corresponding	0	0	02:7501-7559;02:7559-7665	
+03:8	corresponding	1	0	02:7665-7750;02:7750-7808	
+03:9	corresponding	1	0	02:7808-7939	
+03:10	absent	0	0		
+03:11	absent	0	0		
+03:12	corresponding	0	0	02:7939-8119	
+03:13	corresponding	0	0	02:8119-8283;02:8283-8363	
+03:14	corresponding	0	0	02:8363-8444;02:8444-8498	
+03:15	corresponding	0	0	02:8498-8594;02:8594-8691	
+03:16	corresponding	0	0	02:8691-8750;02:8750-8833	
+03:17	absent	0	0		
+03:18	absent	0	0		
+03:19	absent	0	0		
+03:20	absent	0	0		
+03:21	absent	0	0		
+03:22	absent	0	0		
+03:23	absent	0	0		
+03:24	absent	0	0		
+03:25	absent	0	0		
+03:26	absent	0	0		
+03:27	corresponding	0	0	02:8833-8943	
+03:28	corresponding	1	1	02:8943-9035;02:9260-9393	
+03:29	corresponding	0	1	02:9035-9260	
+03:30	absent	0	0		
+03:31	absent	0	0		
+03:32	absent	0	0		
+03:33	absent	0	0		
+03:34	absent	0	0		
+03:34a	addition	1	0	02:9393-9531;02:9531-9702	ob-yale
+03:35	corresponding	1	0	02:9702-9792	
+03:36	corresponding	1	0	02:9792-9900;02:9900-10032	
+03:37	corresponding	1	0	02:10032-10219	
+03:38	corresponding	1	0	02:10219-10328	
+03:39	corresponding	1	0	02:10328-10421	
+03:39a	addition	1	0	02:10421-10580;02:10580-10708;02:10708-10899;02:10899-11049;02:11049-11108	ob-yale
+03:40	corresponding	1	0	02:11108-11265;02:11265-11322	
+03:40a	addition	1	0	02:11322-11401;02:11401-11495	ob-yale
+04:1	corresponding	1	0	02:11495-11784	
+04:2	corresponding	1	1	02:13143-13280;02:13280-13332	
+04:3	corresponding	1	1	02:13332-13393	
+04:4	corresponding	1	1	02:13393-13535	
+04:5	corresponding	1	1	02:13535-13743	
+04:5a	addition	1	1	02:13743-13915;02:13915-14162;02:14162-14408	harmal-dream
+04:6	corresponding	1	1	02:14408-14576	
+04:6a	addition	1	1	02:14576-14758;02:14758-14889	mountain-rescue
+04:7	corresponding	0	1	02:14889-15083	
+04:8	corresponding	0	1	02:15083-15223	
+04:9	absent	0	0		
+04:10	absent	0	0		
+04:11	absent	0	0		
+04:12	absent	0	0		
+04:13	absent	0	0		
+04:14	corresponding	0	1	02:15223-15333	
+04:15	corresponding	0	1	02:15333-15409;02:15409-15547	
+04:15a	addition	1	1	02:15547-15719	dream-reading
+04:16	absent	0	0		
+04:17	corresponding	0	1	02:15719-15894	
+04:18	corresponding	0	1	02:15894-16031;02:16031-16103	
+04:19	corresponding	0	1	02:16103-16242	
+04:20	corresponding	0	1	02:16242-16446	
+04:21	absent	0	0		
+04:22	absent	0	0		
+04:23	absent	0	0		
+04:24	absent	0	0		
+04:25	absent	0	0		
+04:26	absent	0	0		
+04:27	absent	0	0		
+04:28	absent	0	0		
+04:29	absent	0	0		
+04:30	absent	0	0		
+04:31	absent	0	0		
+04:32	absent	0	0		
+04:33	absent	0	0		
+05:1	corresponding	0	1	02:12582-12861	
+05:2	corresponding	0	1	02:12861-13097	
+05:3	corresponding	0	1	02:13097-13143	
+05:4	absent	0	0		
+05:4a	addition	1	1	02:11784-11904	
+05:5	corresponding	1	1	02:11904-11970	
+05:6	corresponding	0	1	02:11970-12096	
+05:7	corresponding	0	1	02:12096-12233	
+05:8	corresponding	0	1	02:12233-12462	
+05:9	corresponding	0	1	02:12462-12582	
+05:10	absent	0	0		
+05:10a	addition	1	0	02:16446-16614;02:16614-16678	sumerian-huwawa
+05:10b	addition	1	1	02:16761-16937;02:16937-17115;02:17115-17282;02:17282-17367	sumerian-huwawa
+05:10c	addition	1	1	02:17367-17840;02:17840-18122	sumerian-huwawa
+05:10d	addition	1	1	02:18122-18267;02:18267-18401;02:18401-18649;02:18649-18726	sumerian-huwawa
+05:10e	addition	1	1	02:18726-18832;02:18832-18984;02:18984-19151;02:19151-19453	sumerian-huwawa
+05:11	absent	0	0		
+05:12	absent	0	0		
+05:13	absent	0	0		
+05:14	absent	0	0		
+05:15	absent	0	0		
+05:16	absent	0	0		
+05:17	corresponding	1	1	02:20173-20346	
+05:18	corresponding	1	1	02:16678-16761;02:19631-19796	
+05:19	corresponding	0	1	02:19796-19956	
+05:20	corresponding	1	1	02:19956-20173	
+05:21	absent	0	0		
+05:22	absent	0	0		
+05:23	absent	0	0		
+05:24	absent	0	0		
+05:25	corresponding	1	1	02:19453-19631	
+05:26	absent	0	0		
+05:27	absent	0	0		
+05:28	absent	0	0		
+05:29	absent	0	0		
+05:30	corresponding	0	0	02:20346-20554	
+05:31	corresponding	1	0	02:20554-20753	
+05:31a	addition	1	0	02:20753-20914;02:20914-21023	sumerian-huwawa
+05:31b	addition	1	0	02:21023-21186;02:21186-21522	sumerian-huwawa
+05:32	absent	0	0		
+05:33	corresponding	1	1	02:21522-21595;02:21743-21820	
+05:34	corresponding	0	1	02:21820-21940	
+05:34a	addition	1	1	02:21940-22126;02:22126-22392	sumerian-huwawa
+05:35	corresponding	1	1	02:22392-22481;02:22481-22656	
+05:36	absent	0	0		
+05:37	absent	0	0		
+05:38	absent	0	0		
+05:39	absent	0	0		
+05:40	absent	0	0		
+05:41	corresponding	1	1	02:21595-21743	
+05:42	absent	0	0		
+05:43	corresponding	1	0	02:22656-22813	
+05:44	corresponding	1	0	02:22813-22920	
+05:44a	addition	1	0	02:22920-22940;02:22940-23083;02:23083-23296	ishchali
+05:45	absent	0	0		
+05:46	absent	0	0		
+05:47	absent	0	0		
+05:48	absent	0	0		
+05:49	corresponding	1	0	02:23296-23469;02:23469-23654	
+05:49a	addition	1	0	02:23654-23800;02:23800-23968	ishchali
+05:50	corresponding	1	0	02:23968-24216	
+05:51	absent	0	0		
+05:52	absent	0	0		
+05:53	absent	0	0		
+05:53a	addition	1	0	02:24216-24393;02:24393-24534	sumerian-huwawa
+05:53b	addition	1	0	02:24534-24701;02:24701-24941	sumerian-huwawa
+06:1	corresponding	0	0	03:0-163;03:163-246	
+06:2	corresponding	0	0	03:246-311;03:311-444	
+06:3	corresponding	0	0	03:444-610;03:610-667	
+06:4	corresponding	1	0	03:667-762;03:762-825	
+06:5	corresponding	1	0	03:825-943;03:943-1013	
+06:6	corresponding	0	0	03:1013-1098	
+06:7	corresponding	0	0	03:1098-1174;03:1174-1289	
+06:8	corresponding	0	0	03:1289-1410;03:1410-1579	
+06:9	corresponding	0	0	03:1579-1611;03:1611-1687	
+06:10	corresponding	0	0	03:1687-1764;03:1764-1866	
+06:11	corresponding	0	0	03:1866-1917;03:1917-2006	
+06:12	corresponding	0	0	03:2006-2083;03:2083-2240	
+06:13	corresponding	0	0	03:2240-2416;03:2416-2456	
+06:14	corresponding	0	0	03:2456-2569	
+06:15	corresponding	0	0	03:2569-2679	
+06:16	corresponding	0	0	03:2679-2753;03:2753-2839	
+06:17	corresponding	0	0	03:2839-2946;03:2946-3005	
+06:18	corresponding	0	0	03:3005-3211	
+06:19	corresponding	1	0	03:3211-3356;03:3356-3476	
+06:20	corresponding	0	0	03:3476-3628	
+06:21	corresponding	1	0	03:3628-3759	
+06:22	corresponding	1	0	03:3759-3817;03:3817-3940	
+06:23	corresponding	0	0	03:3940-4099	
+06:24	corresponding	0	0	03:4099-4237;03:4237-4388	
+06:25	corresponding	0	0	03:4388-4596	
+06:26	corresponding	0	0	03:4596-4670	
+06:27	corresponding	0	0	03:4670-4747;03:4747-4850	
+06:28	corresponding	0	0	03:4850-4914	
+06:29	corresponding	0	0	03:4914-5078	
+06:30	corresponding	0	0	03:5078-5225;03:5225-5307	
+06:31	corresponding	0	0	03:5307-5403	
+06:32	absent	0	0		
+06:33	corresponding	0	0	03:5403-5461	
+06:34	corresponding	0	0	03:5461-5526	
+06:35	corresponding	1	0	03:5526-5596	
+06:36	corresponding	1	0	03:5596-5708	
+06:37	corresponding	0	0	03:5708-5884	
+06:38	corresponding	0	0	03:5884-6047;03:6047-6084	
+06:39	corresponding	0	0	03:6084-6377	
+06:40	corresponding	0	0	03:6377-6431;03:6431-6562;03:6562-6630	
+06:41	corresponding	0	0	03:6630-6713;03:6713-6796	
+06:42	corresponding	0	0	03:6796-6908;03:6908-6989	
+06:43	corresponding	0	0	03:6989-7057	
+06:44	corresponding	1	0	03:7057-7124;03:7124-7231	
+07:1	corresponding	1	0	03:7231-7290	
+07:1a	addition	1	0	03:7290-7313;03:7313-7500;03:7500-7686;03:7686-7751	hittite-council
+07:1b	addition	1	0	03:7751-7936;03:7936-8055	
+07:2	corresponding	0	0	03:8055-8144	
+07:3	corresponding	0	0	03:8144-8204;03:8204-8275	
+07:4	corresponding	0	0	03:8275-8360;03:8360-8458	
+07:5	corresponding	0	0	03:8458-8496;03:8496-8664	
+07:6	absent	0	0		
+07:7	absent	0	0		
+07:8	corresponding	0	0	03:8664-8841	
+07:9	corresponding	1	1	03:13564-13690	
+07:10	corresponding	1	1	03:13690-13731	
+07:11	corresponding	0	1	03:13731-14032	
+07:12	corresponding	0	1	03:14032-14060;03:14060-14157	
+07:13	absent	0	0		
+07:14	absent	0	0		
+07:15	corresponding	0	1	03:8841-8987	
+07:16	corresponding	0	1	03:8987-9114	
+07:17	corresponding	0	1	03:9114-9247	
+07:18	corresponding	0	1	03:9247-9379	
+07:19	corresponding	0	1	03:9379-9548	
+07:20	corresponding	0	1	03:9548-9677	
+07:21	corresponding	0	1	03:9677-9711;03:9711-9756	
+07:22	corresponding	0	1	03:9756-9964	
+07:23	corresponding	0	1	03:9964-10035	
+07:24	absent	0	0		
+07:25	corresponding	0	1	03:10035-10153;03:10153-10222	
+07:26	corresponding	0	1	03:10222-10341;03:10341-10445	
+07:27	corresponding	0	1	03:10445-10486;03:10486-10609	
+07:28	corresponding	0	1	03:10609-10730;03:10730-10789	
+07:29	corresponding	0	1	03:10789-10926	
+07:30	corresponding	0	1	03:10926-11117	
+07:31	corresponding	1	1	03:11117-11313	
+07:32	corresponding	1	1	03:11313-11427	
+07:33	corresponding	1	1	03:11427-11590;03:11590-11703	
+07:34	corresponding	0	1	03:11703-11887	
+07:35	corresponding	0	1	03:11887-11946;03:11946-11991	
+07:36	corresponding	0	1	03:11991-12024	
+07:37	corresponding	0	1	03:12024-12047	
+07:38	corresponding	0	1	03:12047-12099;03:12099-12303	
+07:39	corresponding	0	1	03:12303-12487	
+07:40	corresponding	0	1	03:12487-12515	
+07:41	corresponding	0	1	03:12515-12809;03:12809-12866	
+07:42	corresponding	0	1	03:12866-13012	
+07:43	corresponding	0	1	03:13012-13193;03:13193-13335	
+07:44	corresponding	1	1	03:13335-13411	
+07:44a	addition	1	1	03:13411-13492;03:13492-13564	netherworld-vision
+07:45	absent	0	0		
+07:46	absent	0	0		
+07:47	corresponding	0	1	03:14157-14301;03:14448-14613	
+07:47a	addition	1	1	03:14301-14448	
+07:48	corresponding	0	0	03:14613-14762;03:14762-14791	
+07:49	corresponding	1	0	03:14791-14919;03:14919-15023	
+08:1	corresponding	0	1	03:15023-15109;03:15410-15468	
+08:2	corresponding	0	1	03:15468-15645	
+08:3	corresponding	0	1	03:15645-15851;03:16162-16229	
+08:4	corresponding	0	1	03:15851-16025	
+08:5	corresponding	0	1	03:16025-16162	
+08:6	corresponding	0	1	03:16229-16315	
+08:7	corresponding	1	1	03:16315-16419	
+08:8	corresponding	1	1	03:16419-16466;03:16466-16519	
+08:9	corresponding	0	1	03:16519-16640;03:16640-16690	
+08:10	corresponding	0	1	03:16690-16776	
+08:11	corresponding	0	1	03:15109-15251	
+08:12	corresponding	0	1	03:15251-15280;03:15280-15410	
+08:13	absent	0	0		
+08:14	corresponding	0	0	03:16776-16816;03:16816-16986	
+08:15	corresponding	0	0	03:16986-17162	
+08:16	corresponding	0	1	03:17162-17206;03:17206-17294;03:17952-18007	
+08:17	corresponding	0	1	03:18007-18132	
+08:18	corresponding	0	1	03:18132-18234	
+08:19	corresponding	0	1	03:17294-17459	
+08:20	corresponding	0	1	03:17459-17587;03:17587-17728	
+08:20a	addition	1	1	03:17728-17952	
+08:21	absent	0	0		
+08:22	absent	0	0		
+08:23	absent	0	0		
+08:24	absent	0	0		
+08:25	absent	0	0		
+08:26	absent	0	0		
+08:27	absent	0	0		
+08:28	absent	0	0		
+08:29	absent	0	0		
+08:30	absent	0	0		
+08:31	absent	0	0		
+08:32	absent	0	0		
+08:33	absent	0	0		
+08:34	absent	0	0		
+08:35	corresponding	1	0	03:18234-18268;03:18268-18317	
+08:36	corresponding	1	0	03:18317-18430	
+09:1	corresponding	1	0	04:0-267	
+09:2	corresponding	1	0	04:267-414	
+09:2a	addition	1	0	04:414-696	dilmun
+09:3	corresponding	1	0	04:696-936	
+09:4	corresponding	1	0	04:936-1017;04:1017-1129	
+09:5	corresponding	0	0	04:1129-1227	
+09:6	corresponding	0	0	04:1227-1367;04:1367-1459	
+09:7	corresponding	0	0	04:1459-1657	
+09:8	corresponding	0	0	04:1657-1735;04:1735-1893	
+09:9	corresponding	0	0	04:1893-1974;04:1974-2047	
+09:10	corresponding	0	0	04:2047-2153	
+09:11	corresponding	1	0	04:2153-2189	
+09:11a	addition	1	0	04:2189-2314;04:2314-2431;04:2431-2525	ob-meissner
+09:12	corresponding	1	0	04:2525-2595;04:2595-2748	
+09:13	corresponding	0	0	04:2748-2909	
+09:14	corresponding	1	0	04:2909-3024;04:3024-3097	
+09:15	absent	0	0		
+09:16	corresponding	1	0	04:3097-3206;04:3206-3238	
+09:17	corresponding	0	0	04:3238-3398	
+09:18	corresponding	0	0	04:3398-3433	
+09:19	corresponding	0	0	04:3433-3560	
+09:20	corresponding	0	0	04:3560-3701	
+09:21	corresponding	0	0	04:3701-3817	
+09:22	corresponding	0	0	04:3817-3885;04:3885-3936	
+09:23	corresponding	0	0	04:3936-4053	
+09:24	corresponding	0	0	04:4053-4178	
+09:25	corresponding	0	0	04:4178-4302	
+09:26	corresponding	0	0	04:4302-4431	
+09:27	corresponding	0	0	04:4431-4490;04:4490-4572	
+09:28	corresponding	0	0	04:4572-4678;04:4678-4729	
+09:29	corresponding	0	0	04:4729-4862	
+09:30	corresponding	0	0	04:4862-5055	
+09:31	corresponding	0	0	04:5055-5112	
+09:32	corresponding	0	0	04:5112-5213	
+09:33	absent	0	0		
+09:33a	addition	1	0	04:5213-5501;04:5501-5886	ob-meissner
+10:1	corresponding	1	0	04:5886-6004;04:6004-6097	
+10:2	corresponding	1	0	04:6097-6170;04:6170-6231	
+10:3	corresponding	0	0	04:6231-6294;04:6294-6365	
+10:4	corresponding	0	0	04:6365-6416;04:6416-6494	
+10:5	corresponding	0	0	04:6494-6591;04:6591-6711	
+10:6	corresponding	0	0	04:6711-6761	
+10:7	absent	0	0		
+10:8	absent	0	0		
+10:9	corresponding	0	0	04:6761-6910;04:6910-6965	
+10:10	corresponding	0	0	04:6965-7204	
+10:11	corresponding	1	0	04:7204-7266;04:7266-7408;04:7408-7484	
+10:12	corresponding	0	0	04:7484-7568	
+10:13	corresponding	1	0	04:7568-7651;04:7651-7755	
+10:14	corresponding	1	0	04:7755-7862	
+10:14a	addition	1	0	04:7862-7977	
+10:15	corresponding	0	0	04:7977-8079	
+10:16	corresponding	0	0	04:8079-8119;04:8119-8187	
+10:17	corresponding	0	0	04:8187-8301	
+10:17a	addition	1	0	04:8301-8426;04:8426-8590;04:8590-8761;04:8761-8934	siduri
+10:18	corresponding	0	0	04:8934-9098	
+10:19	corresponding	0	0	04:9098-9416	
+10:20	corresponding	0	0	04:9416-9565;04:9565-9649	
+10:21	corresponding	0	0	04:9649-9743;04:9743-9839	
+10:22	corresponding	0	0	04:9839-9926;04:9926-10109;04:10109-10160	
+10:23	corresponding	0	0	04:10160-10288	
+10:24	corresponding	1	1	04:10288-10324;04:10367-10417	
+10:24a	addition	1	1	04:10417-10439	
+10:25	absent	0	0		
+10:26	corresponding	1	1	04:10324-10367;04:10439-10503	
+10:26a	addition	1	0	04:10503-10695	ob-meissner
+10:27	corresponding	0	0	04:10695-10776	
+10:28	corresponding	0	0	04:10776-10874;04:10874-10999	
+10:29	corresponding	0	0	04:10999-11022;04:11022-11078	
+10:30	corresponding	0	0	04:11078-11162;04:11162-11243	
+10:31	corresponding	0	0	04:11243-11273	
+10:32	corresponding	0	0	04:11273-11358	
+10:33	corresponding	0	0	04:11358-11500	
+10:34	corresponding	0	0	04:11500-11666	
+10:35	corresponding	0	0	04:11666-11695	
+10:36	corresponding	0	0	04:11695-11798	
+10:37	corresponding	0	0	04:11798-11996	
+10:38	corresponding	0	0	04:11996-12159	
+10:38a	addition	1	0	04:12159-12546;04:12546-12577	ob-meissner
+10:39	corresponding	1	0	04:12577-12762	
+10:40	corresponding	0	0	04:12762-12936;04:12936-12970	
+10:41	corresponding	0	0	04:12970-13072;04:13072-13212	
+10:42	corresponding	0	0	04:13212-13331	
+10:43	corresponding	0	0	04:13331-13396;04:13396-13560	
+10:44	corresponding	1	0	04:13560-13717	
+10:44a	addition	1	0	04:13717-13943	dilmun
+10:45	corresponding	1	0	04:13943-14143;04:14143-14186	
+10:46	corresponding	1	0	04:14186-14378	
+10:47	absent	0	0		
+10:48	absent	0	0		
+10:49	absent	0	0		
+10:49a	addition	1	0	04:14378-14437;04:14437-14769	
+10:50	corresponding	1	0	04:14769-14874	
+10:51	corresponding	1	0	04:14874-15095	
+10:52	corresponding	0	0	04:15095-15174	
+10:53	corresponding	0	0	04:15174-15257;04:15257-15339	
+10:54	corresponding	0	0	04:15339-15369	
+10:55	corresponding	0	0	04:15369-15453	
+10:56	corresponding	0	0	04:15453-15591	
+10:57	corresponding	0	0	04:15591-15757	
+10:58	corresponding	0	0	04:15757-15786	
+10:59	corresponding	0	0	04:15786-15891	
+10:60	corresponding	0	0	04:15891-16124	
+10:61	corresponding	0	0	04:16124-16241	
+10:62	corresponding	0	0	04:16241-16500	
+10:62a	addition	1	0	04:16500-16556;04:16556-16710;04:16710-16889;04:16889-16941	
+10:63	absent	0	0		
+10:64	absent	0	0		
+10:65	absent	0	0		
+10:66	absent	0	0		
+10:67	absent	0	0		
+10:68	absent	0	0		
+10:69	absent	0	0		
+10:70	absent	0	0		
+10:71	absent	0	0		
+10:72	absent	0	0		
+10:73	absent	0	0		
+10:74	corresponding	1	0	04:16941-17119	
+10:75	corresponding	0	0	04:17119-17292	
+10:76	corresponding	1	0	04:17292-17456	
+10:77	corresponding	0	0	04:17456-17649	
+11:1	corresponding	0	0	04:17649-17820	
+11:2	corresponding	1	0	04:17820-17944;04:17944-18036	
+11:3	corresponding	0	0	04:18036-18138	
+11:4	corresponding	0	0	05:0-125	
+11:5	corresponding	1	0	05:125-177;05:177-265	
+11:5a	addition	1	1	05:292-384;05:384-490;05:490-644	atrahasis
+11:6	corresponding	1	1	05:265-292;05:644-813	
+11:7	corresponding	0	1	05:813-852;05:852-1025;05:1182-1244	
+11:8	corresponding	0	1	05:1025-1182	
+11:9	corresponding	0	0	05:1244-1404	
+11:10	corresponding	0	0	05:1404-1524	
+11:11	corresponding	0	0	05:1524-1580;05:1580-1673	
+11:12	corresponding	0	0	05:1673-1723;05:1723-1796	
+11:13	corresponding	0	0	05:1796-1860	
+11:14	corresponding	0	0	05:1860-1923	
+11:15	corresponding	0	0	05:1923-1970;05:1970-2111	
+11:16	corresponding	0	0	05:2111-2150;05:2150-2287	
+11:17	corresponding	0	0	05:2287-2472	
+11:18	corresponding	0	0	05:2472-2654;05:2654-2730	
+11:19	corresponding	0	0	05:2730-2799;05:2799-2920	
+11:20	corresponding	0	0	05:2920-3090	
+11:21	corresponding	0	0	05:3090-3182;05:3182-3279	
+11:22	corresponding	0	0	05:3279-3364;05:3364-3413	
+11:23	corresponding	0	0	05:3413-3516;05:3516-3622	
+11:24	corresponding	0	0	05:3622-3800;05:3800-3830	
+11:25	corresponding	0	0	05:3830-4066	
+11:26	corresponding	0	0	05:4066-4159;05:4159-4196	
+11:27	corresponding	0	0	05:4196-4308;05:4308-4376	
+11:28	corresponding	0	0	05:4376-4474;05:4474-4607	
+11:29	corresponding	0	0	05:4607-4674;05:4674-4774	
+11:30	corresponding	0	0	05:4774-4828;05:4828-4881	
+11:31	corresponding	0	0	05:4881-4951	
+11:32	corresponding	0	0	05:4951-5102	
+11:33	corresponding	0	0	05:5102-5165;05:5165-5207	
+11:34	corresponding	0	0	05:5207-5296;05:5296-5400	
+11:35	corresponding	0	0	05:5400-5441;05:5441-5599	
+11:36	corresponding	0	0	05:5599-5628;05:5628-5799;05:5799-5937	
+11:37	corresponding	0	0	05:5937-6056	
+11:38	corresponding	0	0	05:6056-6081;05:6081-6142	
+11:39	corresponding	0	0	05:6142-6263	
+11:40	corresponding	0	0	05:6263-6435;05:6435-6483	
+11:41	corresponding	0	0	05:6483-6568	
+11:42	corresponding	0	0	05:6568-6852	
+11:43	corresponding	0	0	05:6852-7033	
+11:44	corresponding	0	0	05:7033-7181;05:7181-7228	
+11:45	corresponding	0	0	05:7228-7321;05:7321-7413	
+11:46	corresponding	0	0	05:7413-7546	
+11:47	corresponding	0	0	05:7546-7704	
+11:48	corresponding	0	0	05:7704-7826	
+11:49	corresponding	0	0	05:7826-7888;05:7888-7951	
+11:50	corresponding	0	0	05:7951-8090	
+11:51	corresponding	0	0	05:8090-8242;05:8242-8287	
+11:52	corresponding	0	0	05:8287-8414;05:8414-8520	
+11:53	corresponding	0	0	06:0-144;06:144-249	
+11:54	corresponding	0	0	06:249-304;06:304-476;06:476-527	
+11:55	corresponding	0	0	06:527-622;06:622-669	
+11:56	corresponding	0	0	06:669-901	
+11:57	corresponding	0	0	06:901-1029;06:1029-1135	
+11:58	corresponding	0	0	06:1135-1215;06:1215-1298	
+11:59	corresponding	0	0	06:1298-1390;06:1390-1412	
+11:60	corresponding	0	0	06:1412-1538	
+11:61	corresponding	0	0	06:1538-1574;06:1574-1699	
+11:62	corresponding	0	0	06:1699-1766;06:1766-1888	
+11:63	corresponding	0	0	06:1888-2178	
+11:64	corresponding	0	0	06:2178-2368	
+11:65	corresponding	0	0	06:2368-2518;06:2518-2572	
+11:66	corresponding	0	0	06:2572-2710;06:2710-2879	
+11:67	corresponding	0	0	06:2879-3030;06:3030-3128	
+11:68	corresponding	0	0	06:3128-3328	
+11:69	corresponding	0	0	06:3328-3490	
+11:70	corresponding	0	0	06:3490-3624;06:3624-3717	
+11:71	corresponding	0	0	06:3717-3937	
+11:72	corresponding	0	0	06:3937-4059;06:4059-4136	
+11:73	corresponding	0	0	06:4136-4217;06:4217-4358	
+11:74	corresponding	0	0	06:4358-4401;06:4401-4547;06:4547-4596	
+11:75	corresponding	1	0	06:4596-4725;06:4725-4881	
+11:76	corresponding	0	0	06:4881-5045;06:5045-5092	
+11:77	corresponding	0	0	06:5092-5218;06:5218-5253	
+11:78	corresponding	0	0	06:5253-5362;06:5362-5449	
+11:79	corresponding	0	0	06:5449-5537;06:5537-5619	
+11:80	corresponding	1	0	06:5619-5792;06:5792-5923	
+11:81	corresponding	0	0	06:5923-6121	
+11:82	corresponding	0	0	06:6121-6283	
+11:82a	addition	0	0	06:6283-6420;06:6420-6578	
+11:82b	addition	1	0	07:0-337;07:337-486;07:486-666;07:666-839;07:839-1063	sumerian-death
+11:82c	addition	1	0	07:1063-1201;07:1201-1364;07:1364-1471	sumerian-death
+11:82d	addition	1	0	07:1471-1600;07:1600-1820	sumerian-death
+11:82e	addition	1	0	07:1820-2001;07:2001-2177;07:2177-2531	sumerian-death
+11:82f	addition	1	0	07:2531-2704;07:2704-2917	sumerian-death
+11:82g	addition	1	0	07:2917-3114	sumerian-death
+12:1	absent	0	0		
+12:2	absent	0	0		
+12:3	absent	0	0		
+12:4	absent	0	0		
+12:5	absent	0	0		
+12:6	absent	0	0		
+12:7	absent	0	0		
