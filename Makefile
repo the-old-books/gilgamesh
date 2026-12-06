@@ -7,13 +7,14 @@ DEST := $(DESTDIR)$(PREFIX)/share/doc/old-books/gilgamesh
 PDFS := $(addprefix build/,$(addsuffix .pdf,$(BOOKS)))
 REBUILDS := $(addprefix rebuild-,$(BOOKS))
 
-.PHONY: help open build rebuild install develop uninstall clean check $(BOOKS) $(REBUILDS)
+.PHONY: help open open-pdf pdf build rebuild install develop uninstall clean check $(BOOKS) $(REBUILDS)
 help:
 	@printf '%s\n' 'Books: $(BOOKS)' \
 	    'make BOOK opens its PDF; make rebuild-BOOK typesets the editable sources.' \
 	    'make build | check | install | develop | uninstall | clean'
 
-open: gilgamesh
+open open-pdf: gilgamesh
+pdf: build/gilgamesh.pdf
 
 $(BOOKS): %: build/%.pdf
 	"$(ROOT_OPEN)" "$<"
