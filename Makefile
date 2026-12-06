@@ -13,8 +13,7 @@ help:
 	    'make BOOK opens its PDF; make rebuild-BOOK typesets the editable sources.' \
 	    'make build | check | install | develop | uninstall | clean'
 
-open open-pdf: gilgamesh
-pdf: build/gilgamesh.pdf
+pdf open open-pdf: gilgamesh
 
 $(BOOKS): %: build/%.pdf
 	"$(ROOT_OPEN)" "$<"
