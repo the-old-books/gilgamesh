@@ -1,6 +1,7 @@
 /build/
 /runtime/
 /src/root-enterprise/
+/src/logos-demos/
 __pycache__/
 *.pyc
 /source/gilgamesh/gilgamesh/build/
