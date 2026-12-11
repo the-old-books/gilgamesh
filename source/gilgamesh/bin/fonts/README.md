@@ -2,7 +2,7 @@
 
 - `NotoSansBrahmi-Regular.ttf`: [Google Fonts](https://github.com/google/fonts/tree/main/ofl/notosansbrahmi), [OFL-Brahmi.txt.gz](OFL-Brahmi.txt.gz).
 - `NotoSansCuneiform-Regular.ttf`: [Google Fonts](https://github.com/google/fonts/tree/main/ofl/notosanscuneiform), [OFL-Cuneiform.txt.gz](OFL-Cuneiform.txt.gz).
-Chinese edition fonts are supplied by the China collection. The source notices follow for reference.
+Gilgamesh uses Noto Serif CJK TC in the introduction. The other Chinese edition fonts are supplied by the China collection.
 
 - `NotoSerifCJKtc-Regular.otf`: [Noto CJK](https://github.com/notofonts/noto-cjk/tree/main/Serif/OTF/TraditionalChinese), [OFL-CJK.txt.gz](OFL-CJK.txt.gz). This static face avoids the LuaTeX-ja failure observed with the system variable collection.
 - `LogosSunziBrush-Regular.ttf`: a renamed horizontal subset of AR PL UKai TW with nine missing source characters from [BabelStone Han 16.0.3](https://www.babelstone.co.uk/Fonts/Han.html), under the original [Arphic Public License](ARPHICPL-Sunzi.txt.gz). Both upstream copyrights and a dated modification notice are embedded. [Provenance](https://github.com/the-old-books/china/blob/master/china-art-of-war/sources/font-provenance.json.gz) records input hashes. Recreate with `bin/tools/prepare_sunzi_font.py`. This is a modern regular-script brush approximation, **not** a reconstruction of ancient Wu/Chu or Yinqueshan handwriting; see the [Art of War notes](https://github.com/the-old-books/china/blob/master/china-art-of-war/README.md).

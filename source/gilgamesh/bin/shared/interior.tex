@@ -7,8 +7,6 @@
 \ifdefined\LogosContentFile\else\def\LogosContentFile{content.tex}\fi
 \ifdefined\VolumeTitle\else\def\VolumeTitle{}\fi
 \ifdefined\LogosMonochrome\else\def\LogosMonochrome{0}\fi
-% Keep the authored third argument available for annotated editions.
-\ifdefined\LogosIncludeCommentary\else\def\LogosIncludeCommentary{0}\fi
 \usepackage[paperwidth=\LogosWidth,paperheight=\LogosHeight,
   inner=0.95in,outer=0.65in,top=0.7in,bottom=0.75in,headheight=15pt]{geometry}
 \usepackage{fontspec}
@@ -51,7 +49,6 @@
 \usepackage{tikz}
 \usepackage{adjustbox}
 \usepackage{fancyhdr}
-\usepackage{emptypage}
 \usepackage[unicode,hidelinks]{hyperref}
 \input{../ld-logo.tex}
 \input{../bin/shared/cover-art.tex}
@@ -180,38 +177,44 @@
   \fi
   \ifdim\LogosSliceHeight>0.8\textheight\Needspace{6\baselineskip}%
   \else\Needspace{\dimexpr\LogosSliceHeight+4\baselineskip\relax}\fi
-  \hypertarget{verse.\CurrentChapter:\theVerseNumber}{}%
   \VerseHeader\VerseBody{#2}{#1}\endgroup
-  \ifnum\LogosIncludeCommentary=1\relax\LogosCommentary{#3}\fi%
+  \LogosCommentary{#3}%
   \par\addvspace{0.8em}}
 \let\Sentence\Verse
-% Load only the interlinear; the archived preface defines its own typography.
-\input{tex/interlinear.tex}
-\input{../bin/shared/script-history.tex}
+% Optional authored typography, loaded while fontspec is still in the preamble.
+\InputIfFileExists{preface/style.tex}{}{}
 \begin{document}
 \directlua{logoscontents = dofile("../bin/shared/contents.lua");
   logoscontents.current = logoscontents.read("\luaescapestring{\LogosContentFile}")}
-\hypersetup{pdftitle={\BookTitle},pageanchor=false}
+\hypersetup{pdftitle={\BookTitle},pdfauthor={Logos Demos},pageanchor=false}
 \ifnum\LogosIncludeCover=1
   \thispagestyle{empty}\LogosFrontCover\null\clearpage
 \fi
 \thispagestyle{empty}
 \vspace*{0.18\textheight}
 \begin{center}
-{\fontsize{38}{44}\selectfont\BookTitle\par}\vspace{1.5em}
+{\fontsize{42}{50}\selectfont\scshape\BookTitle\par}\vspace{2em}
 \ifx\VolumeTitle\empty\else{\Large\VolumeTitle\par}\vspace{1em}\fi
+{\Large Logos Demos\par}
 \ifnum\LogosPartial=1
 \vspace{2em}{\large Incomplete source edition — reading proof}\par
 \fi
 \end{center}
-\vfill\null\clearpage
+\vfill{\small\input{edition.tex}\par}\clearpage
+\input{../bin/shared/opening-definitions.tex}
 \setcounter{page}{1}
 \hypersetup{pageanchor=true}
 \frontmatter
-\OldBooksScriptHistory
 \LogosContentsPage
+\IfFileExists{preface.tex}{%
+  \input{preface.tex}%
+}{}
 \mainmatter
 \input{\LogosContentFile}
+\IfFileExists{afterword.tex}{%
+  \backmatter
+  \input{afterword.tex}%
+}{}
 % The print interior must have an even page count; the cover is excluded there.
 \clearpage
 \ifodd\value{LogosPhysicalPages}\thispagestyle{empty}\null\clearpage\fi

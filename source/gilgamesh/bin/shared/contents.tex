@@ -20,5 +20,11 @@
   \pdfbookmark[0]{Contents}{logos-contents}%
   \markboth{Contents}{Contents}%
   \begin{LogosContentsLinks}
+  \IfFileExists{preface.tex}{%
+    \LogosContentsEntry{logos-frame-the-book}{Intro}%
+  }{}%
   \directlua{logoscontents.contents()}%
+  \IfFileExists{afterword.tex}{%
+    \LogosContentsEntry{logos-frame-goodbye-world}{Outro}%
+  }{}%
   \end{LogosContentsLinks}\clearpage}

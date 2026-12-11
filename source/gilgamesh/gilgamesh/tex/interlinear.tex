@@ -1,8 +1,6 @@
 % Compact syllable → sign → gloss stacks precede George and commentary.
 \usepackage{tcolorbox}
 \tcbuselibrary{breakable,skins}
-\setlength{\parskip}{0.5em}
-\raggedbottom
 \definecolor{MutedInk}{gray}{0.43}
 \definecolor{LostInk}{gray}{0.75}
 \definecolor{Signo}{gray}{0}
@@ -113,9 +111,10 @@
     \directlua{gilgamesh.render('\luaescapestring{#1}')}%
     \par\addvspace{6pt}\Needspace{32pt}%
     {\color{RuleColor}\hrule height0.2pt}\nobreak\vspace{3pt}%
+    {\GilLatin\fontsize{7}{9}\selectfont\color{MutedInk}\textsc{Andrew George}\par}\nobreak
     \vspace{2pt}#2%
   \end{GilPassage}%
-  \ifnum\LogosIncludeCommentary=1\relax\GilCommentary{#3}\fi%
+  \GilCommentary{#3}%
   \par\addvspace{4pt}}
 \let\Sentence\Verse
 
