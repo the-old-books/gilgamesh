@@ -15,16 +15,20 @@
   \fill[CoverBackground] (current page.south west) rectangle (current page.north east);
   \coordinate (frontSW) at ([xshift=\CoverFrontLeft]current page.south west);
   \LogosFrontAt{frontSW}{\CoverPanelWidthNumber}{\CoverTrimHeight}{\CoverBaselineNumber}
+  % The back and spine marks also clear the centered proof banner.
+  \node[CoverForeground] at
+    ([xshift=\dimexpr\CoverBleed+\CoverPanelWidth/2\relax,yshift=0.37\paperheight]current page.south west)
+    {\LD[0.9in][0.703125in]};
   \ifnum\CoverShowSpine=1
-    \node[text=CoverAccent,inner sep=0pt] at
-      ([xshift=\CoverSpineCenterX,yshift=0.135\paperheight]current page.south west)
+    \node[CoverForeground,rotate=90] at
+      ([xshift=\CoverSpineCenterX,yshift=0.70\paperheight]current page.south west)
+      {\LogosCoverFace\adjustbox{max totalheight=\CoverSpineTextWidth}{\Large Logos Demos}};
+    \node[CoverForeground] at
+      ([xshift=\CoverSpineCenterX,yshift=0.37\paperheight]current page.south west)
       {\LD[\CoverSpineLogoHeight][\CoverSpineLogoWidth]};
-    \node[text=CoverForeground,rotate=90,inner sep=0pt] at
-      ([xshift=\CoverSpineCenterX,yshift=0.470\paperheight]current page.south west)
-      {\LogosCoverFace\adjustbox{max totalheight=\CoverSpineTextWidth,max width=0.45\paperheight}{\large\BookTitle}};
-    \node[text=CoverAccent,rotate=90,inner sep=0pt] at
-      ([xshift=\CoverSpineCenterX,yshift=0.820\paperheight]current page.south west)
-      {\LogosCoverCaps\adjustbox{max totalheight=\CoverSpineTextWidth,max width=0.18\paperheight}{The Old Books}};
+    \node[CoverForeground,rotate=90] at
+      ([xshift=\CoverSpineCenterX,yshift=0.20\paperheight]current page.south west)
+      {\LogosCoverFace\adjustbox{max totalheight=\CoverSpineTextWidth,max width=0.24\paperheight}{\large\BookTitle}};
   \fi
   % The lower-right back panel is deliberately blank for the platform barcode.
 \end{tikzpicture}

@@ -1,5 +1,6 @@
 /build/
 /runtime/
+/pub/kdp/
 /src/root-enterprise/
 /src/logos-demos/
 __pycache__/

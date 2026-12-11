@@ -4,6 +4,7 @@ SHELL := $(shell command -v bash)
 PYTHON ?= python3
 LATEX ?= lualatex
 BUILD ?= build
+INCLUDE_COVER ?= 1
 export TEXMFVAR := $(abspath $(BUILD)/texmf-var)
 
 TEX := $(shell find . -path './build' -prune -o -name '*.tex' -print)
@@ -20,7 +21,7 @@ $(BUILD)/verses.lua: bin/interlinear.py $(DATA)
 $(BUILD)/master.pdf: Makefile $(TEX) $(SHARED) tex/interlinear.lua $(BUILD)/verses.lua $(wildcard preface/images/* preface/fonts/* img/*)
 	@mkdir -p "$(BUILD)" "$(TEXMFVAR)"
 	@set -e -o pipefail; for pass in 1 2 3 4; do \
-		$(LATEX) $(LATEXFLAGS) '\def\GilgameshDataFile{$(BUILD)/verses.lua}\input{master.tex}' 2>&1 | tee "$(BUILD)/latex-console.log"; \
+		$(LATEX) $(LATEXFLAGS) '\def\LogosIncludeCover{$(INCLUDE_COVER)}\def\GilgameshDataFile{$(BUILD)/verses.lua}\input{master.tex}' 2>&1 | tee "$(BUILD)/latex-console.log"; \
 		if [ $$pass -ge 2 ] && ! grep -Eq 'Rerun to get|Rerun LaTeX|Label\(s\) may have changed|There were undefined references' "$(BUILD)/master.log"; then break; fi; \
 	done
 	@$(PYTHON) bin/interlinear.py check-pdf --build "$(BUILD)"
