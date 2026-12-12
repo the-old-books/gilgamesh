@@ -12,7 +12,7 @@ VECTOR_PDF := runtime/gilgamesh-vectorized.pdf
 
 PUBLISH_EBOOK ?= 1
 BOOK_RELEASE_FALLBACK := src/logos-demos/bin/book-release
-BOOK_RELEASE ?= $(or $(firstword $(wildcard $(ROOT)/src/logos-demos/logos-demos/bin/book-release ../../logos-demos/logos-demos/bin/book-release)),$(BOOK_RELEASE_FALLBACK))
+BOOK_RELEASE ?= $(or $(firstword $(wildcard $(ROOT)/src/thedynamiclinker/logos-demos/bin/book-release ../../thedynamiclinker/logos-demos/bin/book-release)),$(BOOK_RELEASE_FALLBACK))
 KDP_PAPER ?= premium-color
 KDP_OUTPUT_DIR ?= pub/kdp
 COVER_INTERIOR ?=
